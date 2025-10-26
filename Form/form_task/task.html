@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .one {
+        width: 300px;
+        height: 30px;
+      }
+      .two {
+        width: 150px;
+        height: 30px;
+      }
+      .main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .three {
+        font-style: italic;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <form class="form-control">
+        <h3 class="three">Registration Form</h3>
+
+        <input
+          type="text"
+          name="firstname"
+          id="firstname"
+          placeholder="Enter Your FirstName"
+          class="one"
+        />
+        <br />
+        <br />
+        <input
+          type="text"
+          name="lastname"
+          id="lastname"
+          class="one"
+          placeholder="Enter Your Lastename"
+        />
+        <br />
+        <br />
+        <input
+          type="password"
+          name="password"
+          id="password"
+          class="one"
+          placeholder="Enter Your Password"
+        />
+        <br />
+        <br />
+        <input
+          type="password"
+          name="confirm_password"
+          id="Cpassword"
+          class="one"
+          placeholder="Confirm Password"
+        />
+        <br />
+        <br />
+
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="one"
+          placeholder="Enter Your Email"
+        />
+        <br />
+        <br />
+        <label for="DOB">Date Of Birth :-</label>
+        <input type="date" name="DOB" id="DOB" />
+        <br />
+        <br />
+        <label for="percentage">Percentage</label>
+        <input
+          type="range"
+          name="percentage"
+          id="percentage"
+          max="100"
+          min="35"
+        />
+        <span class="display">68</span>
+        <br />
+        <br />
+        <label for="skills">Select Skills :</label>
+        <div id="skills">
+          <input type="checkbox" name="skills" id="java" value="java" />
+          <label for="java">Java</label>
+
+          <input type="checkbox" name="skills" id="SQL" value="SQL" />
+          <label for="SQL">SQL</label>
+
+          <input type="checkbox" name="skills" id="react" value="react" />
+          <label for="react">React</label>
+
+          <input type="checkbox" name="skills" id="js" value="js" />
+          <label for="js">Js</label>
+        </div>
+        <br />
+        <br />
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+          <option value="">--Select Country--</option>
+          <option value="india">India</option>
+          <option value="usa">United States</option>
+          <option value="uk">United Kingdom</option>
+          <option value="canada">Canada</option>
+          <option value="australia">Australia</option>
+          <option value="japan">Japan</option>
+          <option value="germany">Germany</option>
+          <option value="france">France</option>
+          <option value="italy">Italy</option>
+          <option value="brazil">Brazil</option>
+        </select>
+        <br />
+        <br />
+        <label for="">Select Gender :-</label>
+        <br />
+
+        <label> <input type="radio" name="gender" value="male" /> Male </label
+        ><br />
+
+        <label>
+          <input type="radio" name="gender" value="female" /> Female </label
+        ><br />
+
+        <label> <input type="radio" name="gender" value="other" /> Other </label
+        ><br />
+        <br />
+        <button type="submit" class="two">Submit</button>
+      </form>
+    </div>
+    <script src="./Task.js"></script>
+  </body>
+</html>
