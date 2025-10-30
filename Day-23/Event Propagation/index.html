@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh; /* full screen height */
+      margin: 0;
+    }
+    .c,
+    .p,
+    .gp {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .c {
+      height: 100px;
+      width: 100px;
+      border: 1px solid black;
+    }
+    .p {
+      height: 200px;
+      width: 200px;
+      border: 1px solid black;
+    }
+    .gp {
+      height: 300px;
+      width: 300px;
+      border: 1px solid black;
+    }
+  </style>
+  <body>
+    <div class="gp">
+      <div class="p">
+        <div class="c"></div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
