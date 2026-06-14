@@ -1,0 +1,14 @@
+{
+  "people": [
+    { "id": 1, "name": "Devendra Mali", "age": 23 },
+    { "id": 2, "name": "Aamisha Sardesai", "age": 22 },
+    { "id": 3, "name": "Rohit Sharma", "age": 25 },
+    { "id": 4, "name": "Sneha Patel", "age": 24 },
+    { "id": 5, "name": "Aarav Mehta", "age": 21 },
+    { "id": 6, "name": "Priya Deshmukh", "age": 26 },
+    { "id": 7, "name": "Ravi Kumar", "age": 27 },
+    { "id": 8, "name": "Neha Joshi", "age": 23 },
+    { "id": 9, "name": "Karan Singh", "age": 24 },
+    { "id": 10, "name": "Pooja Nair", "age": 25 }
+  ]
+}
